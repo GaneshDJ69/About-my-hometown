@@ -100,4 +100,18 @@ footer {
 
 #afoot1:hover {
     color: rgb(31, 31, 255);
+
+}
+
+button {
+    display: block;
+    margin: 7px 0px;
+    padding: 10px 16px;
+    background-color: navy;
+    color: white;
+}
+
+button:hover {
+    cursor: pointer;
+    background-color: red;
 }
